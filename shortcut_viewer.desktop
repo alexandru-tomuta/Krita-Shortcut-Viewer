@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Service
+ServiceTypes=Krita/PythonPlugin
+X-KDE-Library=shortcut_viewer
+X-Python-2-Compatible=false
+Name=Shortcut Viewer
+Comment=A docker that draws your configured Krita shortcuts on a keyboard, for each modifier combination
