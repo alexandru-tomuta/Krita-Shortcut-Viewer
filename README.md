@@ -43,8 +43,9 @@ combinations mix them. Canvas inputs are in italics.
 
 ## Install
 
-**From a zip** (easiest): in Krita, *Tools › Scripts › Import Python Plugin from File…*, pick
-`shortcut_viewer.zip`, then restart Krita.
+**From a zip** (easiest): download `shortcut_viewer.zip` from the
+[latest release](https://github.com/alexandru-tomuta/Krita-Shortcut-Viewer/releases/latest), then in
+Krita, *Tools › Scripts › Import Python Plugin from File…*, pick the zip, and restart Krita.
 
 **By hand**: in Krita, *Settings › Manage Resources › Open Resource Folder*, and copy
 `shortcut_viewer.desktop` and the `shortcut_viewer` folder into its `pykrita` folder. On macOS
